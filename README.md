@@ -195,4 +195,4 @@ tests/            單元測試（不需要 GPU 或模型權重）
 
 本專案參考自 [Henryers/yolov8-traffic-app](https://github.com/Henryers/yolov8-traffic-app)（AGPL-3.0），依 AGPL-3.0 條款，本專案以 [AGPL-3.0](LICENSE) 釋出；[Ultralytics](https://github.com/ultralytics/ultralytics) 套件與 YOLO 模型也是 AGPL-3.0。
 
-VisDrone 與 IDD 限非商業研究用途，因此本 repo 不包含資料集與微調權重；若要把以它們微調的模型用於商業用途，請先確認各自的使用條款。
+VisDrone 與 IDD 限非商業研究用途，因此本 repo 不包含資料集與微調權重。
